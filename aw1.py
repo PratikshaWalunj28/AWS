@@ -15,8 +15,7 @@ df = spark.createDataFrame(data, columns)
 # Step 4: Show data
 df.show()
 
-# Step 5: Filter example
-df.filter(df.Age > 30).show()
+
 
 # Step 6: Stop Spark
 spark.stop()
